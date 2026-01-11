@@ -1,0 +1,4 @@
+[2026-01-11T12:51:11.432Z] userId: cmk8umnvx000od33ho90wo6eu, purchases: ["11"]
+[2026-01-11T12:51:11.458Z] Mapping rec 11: isPaid=true, isPurchased=true
+[2026-01-11T12:51:11.488Z] userId: cmk8umnvx000od33ho90wo6eu, purchases: ["11"]
+[2026-01-11T12:51:11.490Z] Mapping rec 11: isPaid=true, isPurchased=true

@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: noname-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: noname
+      POSTGRES_PASSWORD: noname123
+      POSTGRES_DB: noname_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+

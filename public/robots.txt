@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /settings
+Disallow: /profile
+Disallow: /my-recommendations
+Disallow: /favorites
+Disallow: /purchases
+
+Sitemap: https://yourdomain.com/sitemap.xml
+
